@@ -23,6 +23,7 @@ double height, width, length;
 double weight;
 ~~~ 
 
+
 ## Variable Types
 
 * Tells the computer how to interpret the data stored in a variable
@@ -45,14 +46,14 @@ int k;
 cout << sizeof(k) << endl;  // normally prints 4
 ~~~
 
+
 ## Variable Name(Identifier)
 
 An identifier must start with either:
 * a letter (i.e., A to Z, and a to z), or
 * the underscore symbol (i.e., _)
 * The rest of the character may be __letters (i.e., A to Z, and a to z), digits (i.e., 0 to 9), or The underscore symbol (i.e., _)__
-* C++ is case‐sensitive
-		*  So radius, RADIUS, Radius, etc., are different
+* C++ is case‐sensitive. So radius, RADIUS, Radius, etc., are __different__
 * Cannot be a keyword in C++
 
 
@@ -68,6 +69,7 @@ using namespace std;
 int main () {
   int k = 3;  // Declares an integer k and initializes it to 3.
   int n;      // Declares an integer n with an undetermined value.
+  char c = ‘Y’ // A character constant is written as a character within single quotes
 
   cout << k;  // prints 3
   cout << n;  // output undetermined
