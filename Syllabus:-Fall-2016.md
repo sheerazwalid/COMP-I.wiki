@@ -1,24 +1,24 @@
 ~~~
 Course:           CSE 201 Introduction to Computer Science I
-Sections:         02 (83266), 08 (84509)
+Sections:         
 School:           CSUSB
-Quarter:          Fall 2016
+Quarter:          Spring 2017
 Prerequisites:    Some exposure to programming
 Lecture:          Online
-Lab Sec 02:       Mon 1:30 - 3:20, JB 359, Iulia Golicova
-Lab Sec 08:       Tue 5:30 - 7:20, JB 358, Thakshak Gudimetla
+Lab Sec 02:       Sheeraz Korai
+Lab Sec 08:       Jackie Kelley
 Textbook:         No textbook; free Web-based content only.
-Website:          https://github.com/csusbdt/201/wiki/
+Website:          https://github.com/sheerazwalid/COMP-I/wiki
 Instructor:       Dr. David Turner
-Assistants:       Thakshak Gudimetla
-                  Iulia Golicova
+Assistants:       Sheeraz Walid Korai
+                  Jackie Kelley
 Email:            "David Turner" <dturner@csusb.edu>
-                  "Thakshak Gudimetla" <thakshakg93@gmail.com>
-                  "Iulia Golicova" <iulia.golicova@gmail.com>
-Cloud9:           Thakshak Gudimetla: thakshak
-                  Iulia Golicova: golicova
-Office hours:     Thakshak Gudimetla: Tuesdays 10:30 - 12:30
-                  Iulia Golicova: Mondays after lab and Thursdays 1:30 - 3:30
+                  "Sheeraz Korai" <sheerazwalid@gmail.com>
+                  "Jackie Kelley" <jackiekelley91@gmail.com>
+Cloud9:           Sheeraz Korai: sheerazwalid
+                  Jackie Kelley: ____________
+Office hours:     Sheeraz Korai: __________________
+                  Jackie Kelley: __________________
 ~~~
 
 This is the syllabus for sections 02 and 08; [sections 03 (Wednesday) and 07 (Friday) follow this other syllabus](https://csusbdt.github.io/201-2016-fall/).
