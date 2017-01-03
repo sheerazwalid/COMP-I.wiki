@@ -13,8 +13,15 @@
 ~~~
 variable_type variable_name1, variable_name2;
 ~~~
-      
-int height = 5;
+     
+### Examples:
+~~~
+int age, steps;
+char c;
+bool win;
+double height, width, length;
+double weight;
+~~~ 
 
 ## Variable Types
 
