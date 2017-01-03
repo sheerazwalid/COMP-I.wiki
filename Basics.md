@@ -50,10 +50,7 @@ cout << sizeof(k) << endl;  // normally prints 4
 An identifier must start with either:
 * a letter (i.e., A to Z, and a to z), or
 * the underscore symbol (i.e., _)
-* The rest of the character may be 
-		*  letters (i.e., A to Z, and a to z),
-		*  digits (i.e., 0 to 9), or
-		*  The underscore symbol (i.e., _)
+* The rest of the character may be __letters (i.e., A to Z, and a to z), digits (i.e., 0 to 9), or The underscore symbol (i.e., _)__
 * C++ is case‐sensitive
 		*  So radius, RADIUS, Radius, etc., are different
 * Cannot be a keyword in C++
