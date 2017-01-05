@@ -1,5 +1,6 @@
 ## CSE 201 Introduction to Computer Science I
 
+Instructor: __Dr. David Turner__
 T.A's for section 00: __Jackie Kelley & Sheeraz Korai__
 
  Meeting |               Reading/Lecture               |            Activity            |
