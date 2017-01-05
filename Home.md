@@ -1,6 +1,6 @@
 ## CSE 201 Introduction to Computer Science I
 
-T.A's for section 00: __Aaron the R.A & Sheeraz Korai
+T.A's for section 00: __Aaron the R.A & Sheeraz Korai__
 
  Meeting |               Reading/Lecture               |            Activity            |
 :-------:|---------------------------------------------|--------------------------------|
