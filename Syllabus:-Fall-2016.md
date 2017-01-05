@@ -5,8 +5,8 @@ School:           CSUSB
 Quarter:          Spring 2017
 Prerequisites:    Some exposure to programming
 Lecture:          Online
-Lab Sec 02:       Sheeraz Korai
-Lab Sec 08:       Jackie Kelley
+Lab Sec __:       Sheeraz Korai
+                  Jackie Kelley
 Textbook:         No textbook; free Web-based content only.
 Website:          https://github.com/sheerazwalid/COMP-I/wiki
 Instructor:       Dr. David Turner
