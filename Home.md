@@ -1,4 +1,4 @@
-## CSE 201 Intro to Computer Science I
+## CSE 201 Introduction to Computer Science I
 
 T.A's for section 00: Sheeraz Korai & Jackie Kelley
 
