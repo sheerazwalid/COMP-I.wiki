@@ -13,6 +13,6 @@ T.A's for section 00: Sheeraz Korai & Jackie Kelley
      7   | [[Classes]]                                 | [[A7 Classes]] 
      8   | [[Vectors]]                                 | [[A8 Vectors]] 
      9   | [[Application Development]]                 | [[A9 Application Development]]
-    10   | Final Exam ||
+    10   | [[Final Exam ]]
 
 
