@@ -1,6 +1,6 @@
 ## CSE 201 Introduction to Computer Science I
 
-T.A's for section 00: Sheeraz Korai & Jackie Kelley
+T.A's for section 00: __Jackie Kelley__ & __Sheeraz Korai__
 
  Meeting |               Reading/Lecture               |            Activity            |
 :-------:|---------------------------------------------|--------------------------------|
