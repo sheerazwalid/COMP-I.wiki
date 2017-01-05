@@ -9,7 +9,7 @@
 * To use a variable, you must declare it first.
 * A declaration specifies a type, and contains a list of one or more variables of that type.
 
-### Syntax:
+##### Syntax:
 ~~~
 variable_type variable_name1, variable_name2;
 ~~~
