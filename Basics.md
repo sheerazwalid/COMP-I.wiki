@@ -165,7 +165,7 @@ variable_name = expression;
 int x;
 double y;
 
-x = 7;    // intializes the value of x to 5
+x = 7;                // initializes the value of x to 7
 y = 20.5 + 13.22;    // 20.5 and 13.22 are examples of the expressions
 ~~~
 
@@ -176,17 +176,16 @@ y = 20.5 + 13.22;    // 20.5 and 13.22 are examples of the expressions
 
 ### Operands
 
-* Data on which the computation are performed
-* May be variables and/or constants
+* Might come in the form of variables and/or numbers
 
 ### Operators
 
-* Specify what is to be done on the operands
+* Specify what is being done to the operands
 
 
 ~~~
-2 + x / y;    // 2, x and y are operands. 
-              // '+' and '/' are operators.
+2 + x / y;    // 2, x and y are operands 
+              // '+' and '/' are operators
 ~~~
 
 ## Assignment operator
