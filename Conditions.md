@@ -70,7 +70,7 @@ if (temperature <= 32) {
  F | T | T
  F | F | F
 
-The symbol __!__ means "not".
+The symbol __!__ means "not". 
 
  a | !a 
 :-:|:--:
