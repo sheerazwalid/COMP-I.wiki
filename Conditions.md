@@ -51,7 +51,7 @@ if (temperature <= 32) {
 ## Boolean operators
 
 * The symbol __&amp;&amp;__ means "and".
-* It is __true__ if and only both conditions are __met or true__. Otherwise, it's __false__. 
+* The expression (__a &amp;&amp; b__) is __true__ if and only both operands __a__ and __b__ are __true__. Otherwise, it's __false__. 
 
  a | b | a &amp;&amp; b
 :-:|:-:|:-------------:
