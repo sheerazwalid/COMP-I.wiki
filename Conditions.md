@@ -8,6 +8,8 @@ cin >> temperature;
 
 ## _If_ statement
 
+* 
+
 ~~~
 if (temperature <= 32) {
     cout << "Water will freeze." << endl;
@@ -51,7 +53,7 @@ if (temperature <= 32) {
 ## Boolean operators
 
 * The symbol __&amp;&amp;__ means "and".
-* The expression (__a &amp;&amp; b__) is __true__ if and only both operands __a__ and __b__ are __true__. Otherwise, it's __false__. 
+* The expression (__a &amp;&amp; b__) is __true__ if both operands __a__ and __b__ are __true__. Otherwise, it's __false__. 
 
  a | b | a &amp;&amp; b
 :-:|:-:|:-------------:
@@ -61,7 +63,7 @@ if (temperature <= 32) {
  F | F | F
 
 * The symbol __&#124;&#124;__ means "or".
-* It is __true__ if one of the __conditions__ is __true__. Otherwise, its __false__.
+* The expression a &#124;&#124; b is __true__ if at least one of the __operands__ is __true__. Otherwise, its __false__.
 
  a | b | a &#124;&#124; b
 :-:|:-:|:---------------:
