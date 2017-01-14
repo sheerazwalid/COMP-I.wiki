@@ -1,8 +1,8 @@
 ## Variables
 
 * Used to store data in the memory.
-* Referred to by its identifier (the name of a variable).
-* The data stored in a variable can be changed using the assignment operator.
+* Referred to by its __identifier__ (the name of a variable).
+* The data stored in a variable can be changed using the __assignment operator__.
 
 ## Variables Declaration
 
