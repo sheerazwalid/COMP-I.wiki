@@ -21,7 +21,6 @@ Office hours:     Sheeraz Korai: __________________
                   Jackie Kelley: __________________
 ~~~
 
-This is the syllabus for sections 02 and 08; [sections 03 (Wednesday) and 07 (Friday) follow this other syllabus](https://csusbdt.github.io/201-2016-fall/).
 
 ## Course Format
 
