@@ -8,7 +8,7 @@ cin >> temperature;
 
 ## _If_ statement
 
-* 
+* If statement would be evaluated, if the conditional expression is true
 
 ~~~
 if (temperature <= 32) {
