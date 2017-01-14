@@ -151,9 +151,9 @@ cout << "This is "  "a single "
 
 ## Assignment Statement
 
-* A variable may also be initialized or changed at a later time after its declaration using an __assignment statement__
+* A variable may also be initialized or changed at a later time after its declaration using an __assignment statement__.
 * An assignment statement consists of a variable on the left-hand side of an __equal sign__, 
-and a value or an __expression__ on the right‐hand side
+and a value or an __expression__ on the right‐hand side.
 
 ### Syntax:
 ~~~
@@ -171,12 +171,12 @@ y = 20.5 + 13.22;    // 20.5 and 13.22 are examples of the expressions
 
 ## Expressions
 
-* Expressions Combine variables and constants to produce new values
-* Composed of __operands__ (data) and __operators__ (instructions)
+* Expressions combine variables and constants to produce new values.
+* Expressions are composed of __operands__ (data) and __operators__ (instructions).
 
 ### Operands
 
-* Might come in the form of variables and/or numbers
+* Might come in the form of variables or constants
 
 ### Operators
 
@@ -186,6 +186,7 @@ y = 20.5 + 13.22;    // 20.5 and 13.22 are examples of the expressions
 ~~~
 2 + x / y;    // 2, x and y are operands 
               // '+' and '/' are operators
+              // 'x / y' is an expression 
 ~~~
 
 ## Assignment operator
