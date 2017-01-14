@@ -12,7 +12,7 @@ cin >> temperature;
 
 ~~~
 if (temperature <= 32) {
-    cout << "Water will freeze." << endl;
+    A << endl;
 }
 
 if (temperature > 32) {
@@ -28,7 +28,13 @@ int temperature;
 cin >> temperature;
 
 if (temperature <= 32) {
-    cout << "Water will freeze." << endl;
+    cout << "Water will freeze." << endl;    //cout is an output stream. the expression cout << ____ evaluates to cout 
+
+
+// sample. these are equalient 
+cout << " Water will freeze.";
+cout << endl;
+ 
 } else {
     cout << "Ice will melt." << endl;
 }
@@ -41,7 +47,7 @@ int temperature;
 cin >> temperature;
 
 if (temperature <= 32) {
-    cout << "It's freezing." << endl;
+    cout << "It's freezing." << endl;     
 } else if (temperature <= 60) {
     cout << "It's cool." << endl;
 } else {
@@ -81,7 +87,7 @@ The symbol __!__ means "not".
 
 ~~~
 if (temperature > 32 && temperature < 212) {
-    cout << "Water will appear as a liquid on this planet.";
+    cout << "Water will appear as a liquid on this planet.";    
 }
 ~~~
 
