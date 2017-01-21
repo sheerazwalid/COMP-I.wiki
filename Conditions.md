@@ -64,7 +64,7 @@ Operators | Associativity
 <,<=,>,>= | left to right                        
 ==, !=    | left to right                        
 &&        | left to right                        
-||        | left to right                        
+&#124;&#124;        | left to right                        
 =, +=, –=, *=, /=, %= | right to left 
 
 ## Boolean operators
