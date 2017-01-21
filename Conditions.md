@@ -59,11 +59,11 @@ if (temperature <= 32) {
 Operators | Associativity | Precedence Order 
 :-:|:-:|:-:|:-------------:
 !         | -             | Highest                      
-*,/,%     | left to right | &#124;                       
-+,-       | left to right | &#124;                       
-<,<=,>,>= | left to right | &#124;                       
-==, !=    | left to right | &#124;                       
-&&        | left to right | &#124;                       
+*,/,%     | left to right | &#8595;                       
++,-       | left to right | &#8595;                       
+<,<=,>,>= | left to right | &#8595;                       
+==, !=    | left to right | &#8595;                       
+&&        | left to right | &#8595;                       
 &#124;&#124; | left to right | &#8595;                        
 =, +=, –=, *=, /=, %= | right to left | Lowest
 
