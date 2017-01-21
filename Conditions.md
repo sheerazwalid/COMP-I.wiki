@@ -58,14 +58,14 @@ if (temperature <= 32) {
 
 Operators | Associativity | Precedence Order 
 :-:|:-:|:-:|:-------------:
-!         | -             |                        
+!         | -             | Highest                      
 *,/,%     | left to right                        
 +,-       | left to right                        
 <,<=,>,>= | left to right                        
 ==, !=    | left to right                        
 &&        | left to right                        
 &#124;&#124;        | left to right                        
-=, +=, –=, *=, /=, %= | right to left 
+=, +=, –=, *=, /=, %= | right to left | Lowest
 
 ## Boolean operators
 
