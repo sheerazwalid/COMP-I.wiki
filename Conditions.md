@@ -56,9 +56,9 @@ if (temperature <= 32) {
 ~~~
 ## Precedence & Associativity Summary
 
-Operators | Associativity 
-:-:|:-:|:-------------:
-!         | -                                    
+Operators | Associativity | Precedence Order 
+:-:|:-:|:-:|:-------------:
+!         | -             |                        
 *,/,%     | left to right                        
 +,-       | left to right                        
 <,<=,>,>= | left to right                        
