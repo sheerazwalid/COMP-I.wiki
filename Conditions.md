@@ -55,6 +55,10 @@ if (temperature <= 32) {
 }
 ~~~
 
+Operators | Associativity 
+:-:|:-:|:-------------:
+!         | -
+*,/,%
 
 ## Boolean operators
 
