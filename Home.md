@@ -2,7 +2,7 @@
 
 Instructor: __Dr. David Turner__
 
-T.A's for section 00: __Jackie Kelley & Sheeraz Korai__
+T.A for section 00: __Sheeraz Korai__
 
  Meeting |               Reading/Lecture               |            Activity            |
 :-------:|---------------------------------------------|--------------------------------|
